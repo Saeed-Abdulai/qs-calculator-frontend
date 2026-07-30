@@ -11,9 +11,6 @@ cp .env.example .env
 npm run dev
 ```
 
-Make sure the backend is running first (default `http://localhost:5000`).
-Set `VITE_API_URL` in `.env` if your backend runs elsewhere (e.g. after deploying to Render).
-
 ## How it works
 
 1. **Calculators tab** — pick a trade (Excavation, Concrete, Blockwork, Steel, Roofing,
@@ -41,13 +38,5 @@ src/
 └── App.jsx                    # tab navigation shell
 ```
 
-## Adding a new trade or field
 
-Add an entry to `src/config/tradeFields.js` with the field list, and a matching
-calculator function on the backend (`src/calculators/`) - the form renders itself
-from that config, no extra UI code needed.
 
-## Deployment
-
-Deploy to Vercel like your other frontend projects. Set `VITE_API_URL` as an
-environment variable in Vercel pointing to your deployed Render backend URL.
